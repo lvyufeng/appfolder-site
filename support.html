@@ -53,13 +53,13 @@ section[lang="en"]{margin-top:3rem}
 <h2>从 Safari 添加网站</h2>
 <p>在 Safari 分享面板选择 AppFolder，按需填写名称并点「保存」，然后自行打开 AppFolder →「我的分组」→「待添加网页」。选择网页和目标分组，再保存分组。取消或保存失败会保留待添加记录；只有成功保存后才移出列表。</p>
 <h2>备份与恢复</h2>
-<p>可导出整个资料库，或从分组菜单分享单个已保存分组。导入先预览，确认后新增分组副本并保留已有图标设置。当前格式为 v16，兼容读取 v1–16；系统动作需要在目标设备重新配置。完整备份还包含保存的动作资料库记录和外观预设，单组分享只携带相关记录。</p>
-<p>文件可能包含联系人姓名、电话号码、完整网址和照片小图，请选择合适的保存位置或接收方。App 内删除内容不会删除已导出的副本。</p>
+<p>可导出整个资料库，或从分组菜单分享单个已保存分组。导入先预览，确认后新增分组副本并保留已有图标设置。从 AppFolder 1.1 起，导出格式为 v17，可读取 v1–17。系统动作需要在目标设备重新配置。完整备份还包含保存的动作资料库记录和外观预设，单组分享只携带相关记录。</p>
+<p>AppFolder 不会加密导出的文件。文件可能包含联系人姓名和号码、完整网址、照片小图、App 标识符、商店编号和地区，以及自定义图标。请在保存或分享前核对内容和接收方。App 内删除内容不会删除已导出的副本。</p>
 <h2>常见问题</h2>
 <h3>为什么点按没有打开预期 App？</h3>
 <p>先检查系统「编辑小组件」里的动作是否已选择，并在 App 的「小组件配置检查」中核对名称。动作缺失或重名时需要重新配置。若目标 App 已删除，请更换动作。</p>
 <h3>图标缺失、认错或修改后没有立即更新？</h3>
-<p>图标搜索需要联网。可在「修正图标」指定正确的 App Store 图标，或设置自己的图标。系统会缓存小组件画面，刷新可能有延迟；检查报告只表示最近一次匹配结果，不是当前桌面组件清单。</p>
+<p>图标搜索需要联网。小组件刷新时，如果本地缺少图标或匹配记录，也可能自动向 Apple 查询和下载图标。可在「修正图标」指定正确的 App Store 图标，或设置自己的图标。系统会缓存小组件画面，刷新可能有延迟；检查报告只表示最近一次匹配结果，不是当前桌面组件清单。</p>
 <h3>日期图标为什么没有在零点立即变化？</h3>
 <p>日期按设备的日历、时区和语言生成；小组件刷新时间由 iOS 安排，日期或设置变化后可能有延迟。此功能不读取日历事件。</p>
 <h3>AppFolder 会向开发者上传个人数据吗？</h3>
@@ -71,8 +71,10 @@ section[lang="en"]{margin-top:3rem}
 <h2>English support</h2>
 <p>Requires iPhone with iOS 27 or later. Hold the Home Screen → Edit → Add Widget → search <strong>AppFolder</strong> → Quick Launch. Select apps or shortcuts under Actions in Edit Widget. Save a layout in My Groups and select it under Group Layout. Action names must uniquely match; websites need no system action.</p>
 <p>Enable Use Group Appearance to apply saved styling. Navigation icons use grid cells. Home Screen and Lock Screen sizes depend on iOS. Widget refresh and authentication are controlled by the system.</p>
-<p>Contacts use AppFolder to hand off to the system; calls require confirmation, SMS is not sent automatically and FaceTime needs a separate Start tap. Only explicitly selected contacts and images are read. Website fetching and browsing contact the services you choose; no personal data is uploaded to the developer. See the <a href="privacy.html#english">English privacy policy</a>.</p>
-<p>Backups may contain contact names/numbers, full URLs and photo thumbnails. Imports add copies after confirmation; system actions need reconfiguration. Support: <a href="mailto:lvyufeng@cqu.edu.cn">lvyufeng@cqu.edu.cn</a> or <a href="https://github.com/lvyufeng/appfolder-site/issues">GitHub Issues</a>.</p>
+<p>Contacts use AppFolder to hand off to the system; calls require confirmation, SMS is not sent automatically and FaceTime needs a separate Start tap. Only explicitly selected contacts and images are read. Website fetching and browsing contact the services you choose; no personal data is uploaded to the developer.</p>
+<p>Starting with version 1.1, AppFolder exports v17 backups and reads formats v1–17. After you confirm an import, AppFolder adds copies. Set up system actions again on the destination device. AppFolder does not encrypt exported files. Check the contents and recipient before sharing. Backups and shared groups may include contact names and numbers, full URLs, photo thumbnails, app identifiers, App Store IDs, storefront codes and custom icons.</p>
+<p>When a widget refreshes, it may automatically query Apple for missing icon matches and download icons. See the <a href="privacy.html#english">privacy policy</a> for details.</p>
+<p>For help, email <a href="mailto:lvyufeng@cqu.edu.cn">lvyufeng@cqu.edu.cn</a> or <a href="https://github.com/lvyufeng/appfolder-site/issues">open a GitHub issue</a>.</p>
 </section>
 <footer>AppFolder · <a href="index.html">首页</a> · <a href="support.html">支持</a> · <a href="privacy.html">隐私政策</a></footer>
 </main>
